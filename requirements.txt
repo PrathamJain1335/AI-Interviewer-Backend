@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+transformers>=4.30.0
+torch>=2.0.0
+pdfminer.six
+python-docx
+requests
+huggingface-hub
+python-multipart
